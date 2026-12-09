@@ -11,7 +11,7 @@ name: hub-imu-firmware
 
 on:
   push:
-    branches: [main, phase-a-image]
+    branches: [main, collar, unified-usb-csi, phase-a-image]
     paths: ['Hardware/hub_imu/firmware/**', '.github/workflows/hub-imu-firmware.yml']
     tags: ['hubimu-v*']
   pull_request:

@@ -7,7 +7,7 @@ name: build-image
 
 on:
   push:
-    branches: [main, phase-a-image]
+    branches: [main, collar, unified-usb-csi, phase-a-image]
     tags: ['v*']
     paths-ignore: ['Hardware/**', '.github/workflows/hub-imu-firmware.yml']
   pull_request:

@@ -4,7 +4,7 @@ Goal: a recording survives anything short of hardware failure, fails loudly
 when it cannot, and the live view is a pure mirror of what the recorders have
 already written. Items are numbered R1… and referenced from commits as
 `[R7]`. Lanes are worked in parallel on separate branches and merged into
-`phase-a-image`; the CI `check` job (and from R30 the test step) is the gate.
+`phase-a-image` (now `collar`); the CI `check` job (and from R30 the test step) is the gate.
 
 Legend: `[ ]` open, `[~]` in progress, `[x]` merged.
 

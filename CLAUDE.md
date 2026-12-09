@@ -9,7 +9,7 @@ https://claude.ai/code/artifact/828028de-6284-4f76-b3f8-3f5925ac1dfe
 ## How to work here
 
 - **Test through GitHub Actions, never locally.** Push, tag a release
-  (`gh release create vX.Y.Z --target phase-a-image ...`), and watch with
+  (`gh release create vX.Y.Z --target collar ...`), and watch with
   `gh run list` / `gh run view <id>`. Do not run Docker or image builds on the
   developer's machine, and never install or update software on it.
 - The image build (`.github/workflows/build-image.yml`) takes about 14 min:
@@ -30,7 +30,7 @@ https://claude.ai/code/artifact/828028de-6284-4f76-b3f8-3f5925ac1dfe
 
 ## State (2026-11-13)
 
-- Branch `phase-a-image` (not merged to main). Releases v0.1.0 … v0.2.3
+- Branch `collar` (renamed from `phase-a-image` on 2026-12-09; not merged to main; `unified-usb-csi` branches from it to add back CSI-camera support as an option). Releases v0.1.0 … v0.2.3
   built green. Test collar: hostname `ewego`, user `kemerelab`, web console
   at http://ewego.local:8080.
 - Recording units (all installed, disabled until started): `ewego-record.target`
